@@ -1,14 +1,18 @@
 [
   {"id":"GCF_000313135.1","display_name":"Acanthamoeba castellanii str. Neff","taxid":1257118,
-  "lineage":["Eukaryota","Amoebozoa","Acanthamoebidae"],
+  "lineage":["Eukaryota","Amoebozoa","Discosea","Acanthamoebidae"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000313135.1/"},
+  
+  {"id":"GCA_003024175.1","display_name":"Planoprotostelium fungivorum","taxid":1890364,
+  "lineage":["Eukaryota","Amoebozoa","Evosea","Cavosteliida"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003024175.1/"},
 
   {"id":"GCF_000004695.1","display_name":"Dictyostelium discoideum AX4","taxid":352472,
-  "lineage":["Eukaryota","Amoebozoa","Dictyostelia"],
+  "lineage":["Eukaryota","Amoebozoa","Evosea","Dictyostelia"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004695.1/"},
 
   {"id":"GCF_000208925.1","display_name":"Entamoeba histolytica HM-1:IMSS","taxid":294381,
-  "lineage":["Eukaryota","Amoebozoa","Entamoebidae"],
+  "lineage":["Eukaryota","Amoebozoa","Evosea","Entamoebidae"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000208925.1/"},
 
   {"id":"GCF_000142905.1","display_name":"Thecamonas trahens ATCC 50062","taxid":461836,
@@ -22,26 +26,126 @@
   {"id":"GCF_000091205.1","display_name":"Cyanidioschyzon merolae strain 10D","taxid":280699,
   "lineage":["Eukaryota","Archaeplastida","Rhodophyta"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000091205.1/"},
+
+  {"id":"GCA_009829735.1","display_name":"Pyropia yezoensis","taxid":2788,
+  "lineage":["Eukaryota","Archaeplastida","Rhodophyta"],
+  "common_name":"susabi-nori","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009829735.1/"},
+
+  {"id":"GCF_000471905.2","display_name":"Amborella trichopoda","taxid":13333,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Amborellales"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000471905.2/"},
  
   {"id":"GCF_000001735.4","display_name":"Arabidopsis thaliana","taxid":3702,
-  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Angiosperms","Eudicots"],
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
   "common_name":"thale cress","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/"},
 
-  {"id":"GCF_034140825.1","display_name":"Oryza sativa Japonica Group","taxid":null,
-  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Angiosperms","Monocots"],
-  "common_name":"rice","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034140825.1/"},
+  {"id":"GCF_034140825.1","display_name":"Oryza sativa Japonica Group","taxid":39947,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"Japanese rice","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034140825.1/"},
+
+  {"id":"GCF_026745355.1","display_name":"Beta vulgaris subsp. vulgaris","taxid":3555,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"sugar beet","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026745355.1/"},
+
+  {"id":"GCF_022201045.2","display_name":"Citrus sinensis","taxid":2711,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"sweet orange","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_022201045.2/"},
+
+  {"id":"GCF_014633365.1","display_name":"Diospyros lotus","taxid":55363,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"date plum","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014633365.1/"},
+
+  {"id":"GCF_000004515.6","display_name":"Glycine max","taxid":3847,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"soybean","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004515.6/"},
+
+  {"id":"GCF_002870075.5","display_name":"Lactuca sativa","taxid":4236,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"garden lettuce","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002870075.5/"},
+
+  {"id":"GCF_042453785.1","display_name":"Malus domestica","taxid":3750,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"apple","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_042453785.1/"},
+
+  {"id":"GCF_000365185.1","display_name":"Nelumbo nucifera","taxid":4432,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"sacred lotus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000365185.1/"},
+
+  {"id":"GCF_000226075.1","display_name":"Solanum tuberosum","taxid":4113,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"potato","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000226075.1/"},
+
+  {"id":"GCF_030704535.1","display_name":"Vitis vinifera","taxid":29760,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Eudicots"],
+  "common_name":"wine grape","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/"},
+
+  {"id":"GCA_029852735.1","display_name":"Persea americana","taxid":3435,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Magnoliidae"],
+  "common_name":"avocado","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_029852735.1/"},
+
+  {"id":"GCF_001876935.1","display_name":"Asparagus officinalis","taxid":4686,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"garden asparagus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001876935.1/"},
+
+  {"id":"GCF_009730915.1","display_name":"Dioscorea cayenensis subsp. rotundata","taxid":55577,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"yellow (Guinea) yam","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009730915.1/"},
+
+  {"id":"GCF_036884655.1","display_name":"Musa acuminata AAA group","taxid":214697,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"dessert banana","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036884655.1/"},
+
+  {"id":"GCF_000442705.2","display_name":"Phoenix dactylifera","taxid":51953,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"African oil palm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000442705.2/"},
+
+  {"id":"GCF_902167145.1","display_name":"Zea mays","taxid":4577,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Monocots"],
+  "common_name":"corn","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902167145.1/"},
+
+  {"id":"GCF_008831285.2","display_name":"Nymphaea colorata","taxid":210225,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Angiosperms","Nymphaeales"],
+  "common_name":"pocket water lilly","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_008831285.2/"},
+
+  {"id":"GCF_030272615.1","display_name":"Cryptomeria japonica","taxid":3369,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Pinophyta"],
+  "common_name":"Japanese cedar","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030272615.1/"},
+
+  {"id":"GCA_014529385.2","display_name":"Adiantum capillus-veneris","taxid":13818,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Polypodiophyta"],
+  "common_name":"maidenhair fern","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014529385.2/"},
+
+  {"id":"GCF_000143415.4","display_name":"Selaginella moellendorffii","taxid":88036,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Lycopodiophyta"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143415.4/"},
 
   {"id":"GCF_000002425.5","display_name":"Physcomitrium patens","taxid":3218,
-  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Bryopsida"],
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Bryophyta"],
   "common_name":"spreading earthmoss","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002425.5/"},
+
+  {"id":"GCA_037833965.1","display_name":"Marchantia polymorpha subsp. ruderalis","taxid":1480154,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Embryophyta","Marchantiophyta"],
+  "common_name":"common liverwort","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037833965.1/"},
+
+  {"id":"GCA_003427395.1","display_name":"Chara braunii","taxid":69332,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Charales"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003427395.1/"},
+
+  {"id":"GCA_000708835.1","display_name":"Klebsormidium nitens","taxid":105231,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Streptophyta","Klebsormidiales"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000708835.1/"},
+
+  {"id":"GCF_000002595.2","display_name":"Chlamydomonas reinhardtii","taxid":3055,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Chlorophyta"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002595.2/"},
 
   {"id":"GCF_000090985.2","display_name":"Micromonas commoda","taxid":296587,
   "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Chlorophyta"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090985.2/"},
 
-  {"id":"GCA_014529385.2","display_name":"Adiantum capillus-veneris","taxid":13818,
-  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Polypodiopsida"],
-  "common_name":"maidenhair fern","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014529385.2/"},
+  {"id":"GCF_000143455.1","display_name":"Volvox carteri f. nagariensis","taxid":3068,
+  "lineage":["Eukaryota","Archaeplastida","Viridiplantae","Chlorophyta"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/"},
 
   {"id":"GCF_000315625.1","display_name":"Guillardia theta CCMP2712","taxid":905079,
   "lineage":["Eukaryota","Cryptophyceae"],
@@ -95,6 +199,34 @@
   "lineage":["Eukaryota","Haptophyta"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041296205.1/"},
 
+  {"id":"GCA_023515745.1","display_name":"Amoeboaphelidium protococcarum","taxid":1243177,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Aphelidiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023515745.1/"},
+
+  {"id":"GCA_040143965.1","display_name":"Basidiobolus ranarum","taxid":34480,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Basidiobolomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040143965.1/"},
+
+  {"id":"GCA_025594325.1","display_name":"Blastocladiella emersonii ATCC 2266","taxid":1313167,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Blastocladiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025594325.1/"},
+
+  {"id":"GCA_025602915.1","display_name":"Paraphysoderma sedebokerense","taxid":1500003,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Blastocladiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025602915.1/"},
+
+  {"id":"GCF_041956535.1","display_name":"Calcarisporiella thermophila","taxid":911321,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Calcarisporiellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041956535.1/"},
+
+  {"id":"GCA_003615045.1","display_name":"Caulochytrium protostelioides","taxid":1555241,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Chytridiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003615045.1/"},
+
+  {"id":"GCF_000011425.1","display_name":"Aspergillus nidulans FGSC A4","taxid":227321,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000011425.1/"},
+
   {"id":"GCF_000182965.3","display_name":"Candida albicans SC531","taxid":237561,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182965.3/"},
@@ -103,45 +235,145 @@
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182925.2/"},
 
+  {"id":"GCF_001477535.1","display_name":"Pneumocystis jirovecii RU7","taxid":1408657,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001477535.1/"},
+
+  {"id":"GCF_000002495.2","display_name":"Pyricularia oryzae 70-15","taxid":242507,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
+  "common_name":"rice blast fungus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002495.2/"},
+
   {"id":"GCF_000146045.2","display_name":"Saccharomyces cerevisiae S288C","taxid":559292,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
   "common_name":"baker's yeast","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/"},
+
+  {"id":"GCF_000002945.2","display_name":"Schizosaccharomyces pombe","taxid":4896,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
+  "common_name":"fission yeast","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002945.2/"},
+
+  {"id":"GCF_000151645.1","display_name":"Tuber melanosporum","taxid":39416,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Ascomycota"],
+  "common_name":"Perigord (black) truffle","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151645.1/"},
 
   {"id":"GCA_014872705.1","display_name":"Agaricus bisporus var. burnettii","taxid":192524,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
   "common_name":"cultivated mushroom","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014872705.1/"},
 
+  {"id":"GCF_000182895.1","display_name":"Coprinopsis cinerea okayama7#130","taxid":240176,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
+  "common_name":"gray shag mushroom","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182895.1/"},
+
   {"id":"GCF_000149245.1","display_name":"Cryptococcus neoformans H99","taxid":235443,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000149245.1/"},
 
-  {"id":"GCF_026210795.1","display_name":"Rhizophagus irregularis","taxid":588596,
-  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Glomeromycota"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026210795.1/"},
+  {"id":"GCF_000181695.2","display_name":"Malassezia globosa CBS 7966","taxid":425265,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000181695.2/"},
 
-  {"id":"GCF_025094135.1","display_name":"Mucor mucedo","taxid":29922,
-  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mucoromycota"],
-  "common_name":"common pinmould","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025094135.1/"},
+  {"id":"GCF_000328475.2","display_name":"Mycosarcoma maydis","taxid":5270,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
+  "common_name":"corn smut","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000328475.2/"},
 
-  {"id":"GCF_025024165.1","display_name":"Kickxella alabastrina","taxid":61397,
-  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Kickxellomycota"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025024165.1/"},
+  {"id":"GCF_000149925.1","display_name":"Puccinia graminis f. sp. tritici CRL 75-36-700-3","taxid":418459,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
+  "common_name":"stem rust","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000149925.1/"},
 
-  {"id":"GCA_025594325.1","display_name":"Blastocladiella emersonii ATCC 2266","taxid":1313167,
-  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Blastocladiomycetes"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025594325.1/"},
+  {"id":"GCF_000263375.1","display_name":"Wallemia mellicola CBS 633.66","taxid":671144,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Dikarya","Basidiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000263375.1/"},
 
   {"id":"GCF_000203795.2","display_name":"Batrachochytrium dendrobatidis JAM81","taxid":684364,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Chytridiomycota"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000203795.2/"},
 
+  {"id":"GCA_025603075.1","display_name":"Neoconidiobolus thromboides FSU 785","taxid":1314799,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Entomophthoromycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025603075.1/"},
+
+  {"id":"GCA_003547095.1","display_name":"Diversispora epigaea","taxid":1348612,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Glomeromycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003547095.1/"},
+  
+  {"id":"GCF_026210795.1","display_name":"Rhizophagus irregularis","taxid":588596,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Glomeromycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026210795.1/"},
+
+  {"id":"GCA_027576995.1","display_name":"Dimargaris cristalligena","taxid":215637,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Kickxellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027576995.1/"},
+
+  {"id":"GCF_025024165.1","display_name":"Kickxella alabastrina","taxid":61397,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Kickxellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025024165.1/"},
+
+  {"id":"GCA_001969505.1","display_name":"Zancudomyces culisetae","taxid":1213189,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Kickxellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001969505.1/"},
+
   {"id":"GCF_000146465.1","display_name":"Encephalitozoon intestinalis ATCC 50506","taxid":876142,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Microsporidia"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146465.1/"},
 
+  {"id":"GCA_000383075.1","display_name":"Nosema bombycis CQ1","taxid":578461,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Microsporidia"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000383075.1/"},
+
+  {"id":"GCF_000192795.1","display_name":"Vavraia culicis subsp. floridensis","taxid":948595,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Microsporidia"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000192795.1/"},
+
+  {"id":"GCA_025558095.1","display_name":"Hyaloraphidium curvatum","taxid":82268,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Monoblepharomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025558095.1/"},
+
+  {"id":"GCA_016098105.1","display_name":"Actinomortierella wolfii","taxid":90253,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mortierellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016098105.1/"},
+
+  {"id":"GCF_002105155.1","display_name":"Lobosporangium transversale","taxid":64571,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mortierellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002105155.1/"},
+
+  {"id":"GCA_002261195.1","display_name":"Bifiguratus adelaidae","taxid":1938954,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mucoromycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002261195.1/"},
+  
+  {"id":"GCF_025094135.1","display_name":"Mucor mucedo","taxid":29922,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mucoromycota"],
+  "common_name":"common pinmould","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025094135.1/"},
+
+  {"id":"GCF_025399195.1","display_name":"Umbelopsis ramanniana AG","taxid":1314678,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Mucoromycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025399195.1/"},
+
+  {"id":"GCA_002104895.1","display_name":"Anaeromyces robustus","taxid":1754192,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Neocallimastigomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002104895.1/"},
+
+  {"id":"GCA_017911155.1","display_name":"Olpidium bornovanus","taxid":278681,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Olpidiomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017911155.1/"},
+
+  {"id":"GCA_000442015.1","display_name":"Rozella allomycis CSF55","taxid":988480,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Rozellomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000442015.1/"},
+
+  {"id":"GCA_025786725.1","display_name":"Syncephalis fuscata","taxid":1851187,
+  "lineage":["Eukaryota","Opisthokonta","Holomycota","Fungi","Zoopagomycota"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_025786725.1/"},
+
   {"id":"GCF_000388065.1","display_name":"Fonticula alba","taxid":691883,
   "lineage":["Eukaryota","Opisthokonta","Holomycota","Rotosphaerida"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000388065.1/"},
+
+  {"id":"GCF_001186125.1","display_name":"Sphaeroforma arctica JP610","taxid":667725,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Ichthyosporea"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001186125.1/"},
+
+  {"id":"GCF_000151315.2","display_name":"Capsaspora owczarzaki ATCC 30864","taxid":595528,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Filasterea"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151315.2/"},
 
   {"id":"GCF_000002865.3","display_name":"Monosiga brevicollis MX1","taxid":431895,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Choanoflagellata"],
@@ -150,14 +382,6 @@
   {"id":"GCF_000188695.1","display_name":"Salpingoeca rosetta","taxid":946362,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Choanoflagellata"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000188695.1/"},
-
-  {"id":"GCF_000151315.2","display_name":"Capsaspora owczarzaki ATCC 30864","taxid":595528,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Filasterea"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151315.2/"},
-
-  {"id":"GCF_001186125.1","display_name":"Sphaeroforma arctica JP610","taxid":667725,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Ichthyosporea"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001186125.1/"},
 
   {"id":"GCF_000003815.2","display_name":"Branchiostoma floridae","taxid":7739,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Cephalochordata"],
@@ -180,224 +404,412 @@
   "common_name":"sea lamprey","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048934315.1/"},
 
   {"id":"GCF_017639515.1","display_name":"Carcharodon carcharias","taxid":13397,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Chondrichthyes"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Chondrichthyes"],
   "common_name":"great white shark","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_017639515.1/"},
+
+  {"id":"GCF_030144855.1","display_name":"Hypanus sabinus","taxid":79690,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Chondrichthyes"],
+  "common_name":"Atlantic stingray","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030144855.1/"},
+
+  {"id":"GCA_030684275.1","display_name":"Acipenser oxyrinchus oxyrinchus","taxid":40147,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinopterygii"],
+  "common_name":"Atlantic sturgeon","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030684275.1/"},
 
   {"id":"GCF_049306965.1","display_name":"Danio rerio","taxid":7955,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinopterygii"],
   "common_name":"zebrafish","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049306965.1/"},
 
+  {"id":"GCF_016835505.1","display_name":"Polypterus senegalus","taxid":55291,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinopterygii"],
+  "common_name":"gray bichir","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016835505.1/"},
+
+  {"id":"GCF_905237065.1","display_name":"Salmo salar","taxid":8030,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinopterygii"],
+  "common_name":"Atlantic salmon","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_905237065.1/"},
+
   {"id":"GCF_901000725.3","display_name":"Takifugu rubripes","taxid":31033,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinopterygii"],
   "common_name":"Japanese pufferfish (torafugu)","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_901000725.3/"},
+
+  {"id":"GCF_037176945.1","display_name":"Latimeria chalumnae","taxid":7897,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Actinistia"],
+  "common_name":"coelacanth","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176945.1/"},
+
+  {"id":"GCF_019279795.1","display_name":"Protopterus annectens","taxid":7888,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Dipnoi"],
+  "common_name":"West African lungfish","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019279795.1/"},
 
   {"id":"GCF_040938575.1","display_name":"Ambystoma mexicanum","taxid":8296,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amphibia"],
   "common_name":"axolotl","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040938575.1/"},
 
+  {"id":"GCF_901001135.2","display_name":"Rhinatrema bivittatum","taxid":194408,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amphibia"],
+  "common_name":"two-lined caecilian","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_901001135.2/"},
+
   {"id":"GCF_000004195.4","display_name":"Xenopus tropicalis","taxid":8364,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amphibia"],
   "common_name":"western clawed frog","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004195.4/"},
 
+  {"id":"GCF_030867095.1","display_name":"Alligator mississippiensis","taxid":8496,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Reptilia"],
+  "common_name":"American alligator","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030867095.1/"},
+
   {"id":"GCF_035594765.1","display_name":"Anolis carolinensis","taxid":28377,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Reptilia"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Reptilia"],
   "common_name":"Carolina anole","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_035594765.1/"},
 
+  {"id":"GCF_015237465.2","display_name":"Chelonia mydas","taxid":8469,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Reptilia"],
+  "common_name":"green sea turtle","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015237465.2/"},
+
+  {"id":"GCF_057233095.1","display_name":"Heloderma suspectum","taxid":8554,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Reptilia"],
+  "common_name":"gila monster","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_057233095.1/"},
+
+  {"id":"GCF_965638725.1","display_name":"Aptenodytes patagonicus","taxid":9234,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
+  "common_name":"king penguin","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965638725.1/"},
+
+  {"id":"GCF_036370855.1","display_name":"Dromaius novaehollandiae","taxid":8790,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
+  "common_name":"emu","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036370855.1/"},
+
   {"id":"GCF_016699485.2","display_name":"Gallus gallus","taxid":9031,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Aves"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
   "common_name":"chicken","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016699485.2/"},
 
+  {"id":"GCF_000737465.1","display_name":"Haliaeetus leucocephalus","taxid":52644,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
+  "common_name":"bald eagle","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000737465.1/"},
+
   {"id":"GCF_012275295.1","display_name":"Melopsittacus undulatus","taxid":13146,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Aves"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
   "common_name":"budgerigar (common parakket,budgie)","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_012275295.1/"},
 
   {"id":"GCF_048771995.1","display_name":"Taeniopygia guttata","taxid":59729,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Aves"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Aves"],
   "common_name":"zebra finch","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048771995.1/"},
 
-  {"id":"GCF_030014295.1","display_name":"Loxodonta africana","taxid":9785,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Afrotheria"],
-  "common_name":"African savanna elephant","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030014295.1/"},
-
   {"id":"GCF_003339765.1","display_name":"Macaca mulatta","taxid":9544,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Euarchontoglires"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Primates"],
   "common_name":"Rhesus macaque","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003339765.1/"},
 
+  {"id":"GCF_049354715.1","display_name":"Callithrix jacchus","taxid":9483,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Primates"],
+  "common_name":"common marmoset","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/"},
+
   {"id":"GCF_020740605.2","display_name":"Lemur catta","taxid":9447,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Euarchontoglires"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Primates"],
   "common_name":"ring-tailed lemur","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020740605.2/"},
 
+  {"id":"GCF_000334495.1","display_name":"Tupaia belangeri chinensis","taxid":246437,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Scandentia"],
+  "common_name":"Chinese (Northern) tree shrew","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000334495.1/"},
+
+  {"id":"GCF_034190915.1","display_name":"Cavia procellus","taxid":10141,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Rodentia"],
+  "common_name":"domestic guinea pig","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034190915.1/"},
+
   {"id":"GCF_000001635.27","display_name":"Mus musculus","taxid":10090,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Euarchontoglires"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Rodentia"],
   "common_name":"house mouse","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/"},
 
-  {"id":"GCF_950295315.1","display_name":"Erinaceus europaeus","taxid":9365,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Euarchontoglires"],
-  "common_name":"western European hedgehog","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950295315.1/"},
+  {"id":"GCF_036323735.1","display_name":"Rattus norvegicus","taxid":10116,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Rodentia"],
+  "common_name":"brown rat","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036323735.1/"},
 
   {"id":"GCF_964237555.1","display_name":"Oryctolagus cuniculus","taxid":9986,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Euarchontoglires"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Euarchontoglires","Lagomorpha"],
   "common_name":"rabbit","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964237555.1/"},
 
-  {"id":"GCF_011100685.1","display_name":"Canis lupus familiaris","taxid":9615,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
-  "common_name":"dog","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011100685.1/"},
-
   {"id":"GCF_002263795.3","display_name":"Bos taurus","taxid":9910,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
   "common_name":"domestic cattle","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002263795.3/"},
- 
+
+  {"id":"GCF_016772045.2","display_name":"Ovis aries","taxid":9940,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
+  "common_name":"sheep","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016772045.2/"},
+
   {"id":"GCF_011762595.2","display_name":"Tursiops truncatus","taxid":9739,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
   "common_name":"common bottlenose dolphin","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011762595.2/"},
 
+  {"id":"GCF_030028045.1","display_name":"Hippopotamus amphibius kiboko","taxid":575201,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
+  "common_name":"hippopotamus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030028045.1/"},
+
+  {"id":"GCF_054392235.1","display_name":"Sus scrofa","taxid":9823,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
+  "common_name":"pig","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054392235.1/"},
+
   {"id":"GCF_036321535.1","display_name":"Camelus dromedarius","taxid":9838,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Artiodactyla"],
   "common_name":"dromedary camel","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036321535.1/"},
 
   {"id":"GCF_041296265.1","display_name":"Equus caballus","taxid":9796,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Perissodactyla"],
   "common_name":"horse","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041296265.1/"},
 
+  {"id":"GCF_027475565.1","display_name":"Acinonyx jubatus","taxid":32536,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Carnivora"],
+  "common_name":"cheetah","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027475565.1/"},
+
+  {"id":"GCF_018350175.1","display_name":"Felix catus","taxid":9685,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Carnivora"],
+  "common_name":"cat","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018350175.1/"},
+
+  {"id":"GCF_018350215.1","display_name":"Panthera leo","taxid":9689,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Carnivora"],
+  "common_name":"lion","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018350215.1/"},
+
+  {"id":"GCF_018350195.1","display_name":"Panthera tigris","taxid":9694,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Carnivora"],
+  "common_name":"tiger","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018350195.1/"},
+
+  {"id":"GCF_011100685.1","display_name":"Canis lupus familiaris","taxid":9615,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Carnivora"],
+  "common_name":"dog","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011100685.1/"},
+
+  {"id":"GCF_040802235.1","display_name":"Manis javanica","taxid":9974,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Pholidota"],
+  "common_name":"Malayan pangolin","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040802235.1/"},
+
   {"id":"GCF_000147115.1","display_name":"Myotis lucifugus","taxid":59463,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Chiroptera"],
   "common_name":"little brown bat","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000147115.1/"},
 
   {"id":"GCF_014176215.1","display_name":"Rousettus aegyptiacus","taxid":9407,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Laurasiatheria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Chiroptera"],
   "common_name":"Egyptian fruit bat","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_014176215.1/"},
 
+  {"id":"GCF_950295315.1","display_name":"Erinaceus europaeus","taxid":9365,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Laurasiatheria","Eulipotyphla"],
+  "common_name":"western European hedgehog","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_950295315.1/"},
+
+  {"id":"GCF_030014295.1","display_name":"Loxodonta africana","taxid":9785,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Afrotheria"],
+  "common_name":"African savanna elephant","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030014295.1/"},
+  
+  {"id":"GCF_000298275.1","display_name":"Orycteropus afer afer","taxid":1230840,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia","Afrotheria"],
+  "common_name":"aardvark","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000298275.1/"},
+
+  {"id":"GCF_030445035.2","display_name":"Dasypus novemcinctus","taxid":9361,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Placentalia", "Xenartha"],
+  "common_name":"nine-banded armadillo","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030445035.2/"},
+
   {"id":"GCF_027887165.1","display_name":"Monodelphis domestica","taxid":13616,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Marsupialia"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Marsupialia"],
   "common_name":"gray short-tailed opossum","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027887165.1/"},
 
+  {"id":"GCF_003287225.1","display_name":"Phascolarctos cinereus","taxid":38626,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Marsupialia"],
+  "common_name":"koala","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003287225.1/"},
+
   {"id":"GCF_004115215.2","display_name":"Ornithorhynchus anatinus","taxid":9258,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Mammalia","Monotremata"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Chordata","Gnathostomata","Amniota","Mammalia","Monotremata"],
   "common_name":"platypus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004115215.2/"},
 
-  {"id":"GCA_001870725.1","display_name":"Taenia solium","taxid":6204,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Platyhelminthes"],
-  "common_name":"pork tapeworm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001870725.1/"},
+  {"id":"GCF_964355755.1","display_name":"Anneissia japonica","taxid":105859,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Echinodermata"],
+  "common_name":"Mediterranean feather star","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964355755.1/"},
 
   {"id":"GCF_037975245.1","display_name":"Apostichopus japonicus","taxid":307972,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Echinodermata"],
   "common_name":"Japanese sea cucumber","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037975245.1/"},
 
+  {"id":"GCF_902459465.1","display_name":"Asterias ruben","taxid":7604,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Echinodermata"],
+  "common_name":"common (European) starfish","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902459465.1/"},
+
   {"id":"GCF_000002235.5","display_name":"Strongylocentrotus purpuratus","taxid":7668,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Echinodermata"],
   "common_name":"purple sea urchin","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/"},
 
-  {"id":"GCF_000326865.2","display_name":"Helobdella robusta","taxid":6412,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Annelida"],
-  "common_name":"H. robsuta leech","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000326865.2/"},
+  {"id":"GCF_041260155.1","display_name":"Ptychodera flava","taxid":63121,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Hemichordata"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041260155.1/"},
+
+  {"id":"GCF_978046115.1","display_name":"Saccoglossus kowalevskii","taxid":10224,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Deuterostomia","Hemichordata"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_978046115.1/"},
+
+  {"id":"GCF_052857255.1","display_name":"Amblyomma americanum","taxid":6943,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Arachnida"],
+  "common_name":"Lone Star tick","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_052857255.1/"},
 
   {"id":"GCF_016920785.2","display_name":"Ixodes scapularis","taxid":6945,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Arachnida"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Arachnida"],
   "common_name":"black-legged tick","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016920785.2/"},
 
+  {"id":"GCF_043381705.1","display_name":"Parasteatoda tepidariorum","taxid":114398,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Arachnida"],
+  "common_name":"common house spider","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_043381705.1/"},
+
+  {"id":"GCA_982266805.1","display_name":"Scutigera coleoptrata","taxid":29022,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Chilopoda"],
+  "common_name":"house centipede","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_982266805.1/"},
+
+  {"id":"GCF_004210375.1","display_name":"Tachypleus tridentatus","taxid":6853,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Merostomata"],
+  "common_name":"Chinese horseshoe crab","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004210375.1/"},
+
   {"id":"GCF_021134715.1","display_name":"Daphnia pulex","taxid":6669,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Branchiopoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Branchiopoda"],
   "common_name":"common water flea","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_021134715.1/"},
 
+  {"id":"GCF_016086655.4","display_name":"Lepeophtheirus salmonis","taxid":72036,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Copepoda"],
+  "common_name":"salmon louse","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016086655.4/"},
+
   {"id":"GCF_042767895.1","display_name":"Penaeus vannamei","taxid":6689,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Decapoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Decapoda"],
   "common_name":"Pacific white shrimp","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_042767895.1/"},
 
   {"id":"GCF_018991925.1","display_name":"Homarus americanus","taxid":6706,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Decapoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Decapoda"],
   "common_name":"American lobster","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018991925.1/"},
 
+  {"id":"GCF_002204515.2","display_name":"Aedes aegypti","taxid":7159,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
+  "common_name":"yellow fever mosquito","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002204515.2/"},
+
   {"id":"GCF_943734735.2","display_name":"Anopheles gambia","taxid":7165,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Insecta"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
   "common_name":"African malaria mosquito","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_943734735.2/"},
 
   {"id":"GCF_003254395.2","display_name":"Apis mellifera","taxid":7460,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Insecta"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
   "common_name":"honey bee","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003254395.2/"},
 
   {"id":"GCF_030269925.1","display_name":"Bombyx mori","taxid":7091,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Insecta"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
   "common_name":"domestic silkworm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030269925.1/"},
  
+  {"id":"GCF_016801865.2","display_name":"Culex pipiens pallens","taxid":42434,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
+  "common_name":"northern house mosquito","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016801865.2/"},
+
   {"id":"GCF_000001215.4","display_name":"Drosophila melanogaster","taxid":7227,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Insecta"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
   "common_name":"fruit fly","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001215.4/"},
 
+    {"id":"GCF_016802725.1","display_name":"Solenopsis invicta","taxid":13686,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
+  "common_name":"red fire ant","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016802725.1/"},
+
   {"id":"GCF_031307605.1","display_name":"Tribolium castaneum","taxid":7070,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Arthropoda","Pancrustacea","Insecta"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Arthropoda","Pancrustacea","Insecta"],
   "common_name":"red flour beetle","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_031307605.1/"},
 
-  {"id":"GCF_001039355.2","display_name":"Lingula anatina","taxid":7574,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Brachiopoda"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001039355.2/"},
+  {"id":"GCF_019649055.1","display_name":"Paramacrobiotus metropolitanus","taxid":2943436,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Tardigrada"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019649055.1/"},
 
-  {"id":"GCF_963576615.1","display_name":"Watersipora subatra","taxid":2589382,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Bryozoa"],
-  "common_name":"red ripple bryozoan","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963576615.1/"},
-
-  {"id":"GCF_000002075.1","display_name":"Aplysia californica","taxid":6500,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Mollusca"],
-  "common_name":"California sea hare","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/"},
-
-  {"id":"GCF_947242115.1","display_name":"Biomphalaria glabrata","taxid":6526,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Mollusca"],
-  "common_name":"bloodfluke planorb","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947242115.1/"},
-
-  {"id":"GCF_963853765.1","display_name":"Magallana gigas","taxid":29159,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Mollusca"],
-  "common_name":"Pacific oyster","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963853765.1/"},
-
-  {"id":"GCF_001194135.2","display_name":"Octopus bimaculoides","taxid":37653,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Mollusca"],
-  "common_name":"California two-spot octopus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001194135.2/"},
+  {"id":"GCA_954871325.2","display_name":"Gordionus montsenyensis","taxid":3053472,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Nematomorpha"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_954871325.2/"},
 
   {"id":"GCA_050947105.1","display_name":"Ancylostoma duodenale","taxid":51022,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Nematoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Nematoda"],
   "common_name":"Old World hookworm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_050947105.1/"},
 
   {"id":"GCF_000002985.6","display_name":"Caenorhabditis elegans","taxid":6239,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Nematoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Nematoda"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/"},
 
   {"id":"GCF_000181795.1","display_name":"Trichinella spiralis","taxid":6334,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Nematoda"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Nematoda"],
   "common_name":"trichinosis parasite (pork worm)","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000181795.1/"},
 
+  {"id":"GCF_000485595.1","display_name":"Priapulus caudatus","taxid":37621,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Ecdysozoa","Priapulida"],
+  "common_name":"cactus worm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000485595.1/"},
+
+  {"id":"GCA_056362285.1","display_name":"Galeolaria caespitosa","taxid":104685,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Annelida"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_056362285.1/"},
+
+  {"id":"GCF_000326865.2","display_name":"Helobdella robusta","taxid":6412,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Annelida"],
+  "common_name":"H. robsuta leech","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000326865.2/"},
+
+  {"id":"GCF_001039355.2","display_name":"Lingula anatina","taxid":7574,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Brachiopoda"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001039355.2/"},
+
+  {"id":"GCF_963576615.1","display_name":"Watersipora subatra","taxid":2589382,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Bryozoa"],
+  "common_name":"red ripple bryozoan","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963576615.1/"},
+
+  {"id":"GCF_001194135.2","display_name":"Octopus bimaculoides","taxid":37653,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"California two-spot octopus","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001194135.2/"},
+
+  {"id":"GCF_000002075.1","display_name":"Aplysia californica","taxid":6500,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"California sea hare","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002075.1/"},
+
+  {"id":"GCF_947242115.1","display_name":"Biomphalaria glabrata","taxid":6526,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"bloodfluke planorb","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947242115.1/"},
+
+  {"id":"GCF_963853765.1","display_name":"Magallana gigas","taxid":29159,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"Pacific oyster","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963853765.1/"},
+
+  {"id":"GCF_026571515.1","display_name":"Ruditapes philippinarum","taxid":129788,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"Manila clam","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026571515.1/"},
+
+  {"id":"GCF_032854445.1","display_name":"Liolophura sinensis","taxid":3198878,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Mollusca"],
+  "common_name":"Chinese camelback chiton","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_032854445.1/"},
+
   {"id":"GCF_910592395.1","display_name":"Lineus longissimus","taxid":88925,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Nemertea"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Nemertea"],
   "common_name":"bootlace worm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_910592395.1/"},
 
   {"id":"GCF_000237925.1","display_name":"Schistosoma mansoni","taxid":6183,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Platyhelminthes"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Platyhelminthes"],
   "common_name":"S. mansoni blood fluke","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000237925.1/"},
 
-  {"id":"GCF_000485595.1","display_name":"Priapulus caudatus","taxid":37621,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Priapulida"],
-  "common_name":"cactus worm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000485595.1/"},
+  {"id":"GCA_001870725.1","display_name":"Taenia solium","taxid":6204,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Platyhelminthes"],
+  "common_name":"pork tapeworm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001870725.1/"},
 
-  {"id":"GCF_019649055.1","display_name":"Paramacrobiotus metropolitanus","taxid":2943436,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Tardigrada"],
-  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019649055.1/"},
+  {"id":"GCA_965120325.2","display_name":"Rotaria socialis","taxid":392032,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Protostomia","Spiralia","Rotifera"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965120325.2/"},
 
   {"id":"GCF_963678635.1","display_name":"Symsagittifera roscoffensis","taxid":84072,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Bilateria","Xenacoelomorpha"],
   "common_name":"mint-sauce worm","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963678635.1/"},
 
-  {"id":"GCF_038396675.1","display_name":"Hydra vulgaris","taxid":6087,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria"],
-  "common_name":"swiftwater hydra","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_038396675.1/"},
-
-  {"id":"GCF_932526225.1","display_name":"Nematostella vectensis","taxid":45351,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria"],
-  "common_name":"starlet sea anemone","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_932526225.1/"},
-
   {"id":"GCF_013753865.1","display_name":"Acropora millepora","taxid":45264,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hexacorallia"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_013753865.1/"},
 
   {"id":"GCA_003704095.1","display_name":"Pocillopora damicornis","taxid":46731,
-  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria"],
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hexacorallia"],
   "common_name":"cauliflower coral","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_003704095.1/"},
+
+  {"id":"GCF_001417965.1","display_name":"Exaiptasia diaphana","taxid":2652724,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hexacorallia"],
+  "common_name":"pale anemone (Aptasia)","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001417965.1/"},
+
+  {"id":"GCF_932526225.1","display_name":"Nematostella vectensis","taxid":45351,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hexacorallia"],
+  "common_name":"starlet sea anemone","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_932526225.1/"},
+
+  {"id":"GCF_038396675.1","display_name":"Hydra vulgaris","taxid":6087,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hydrozoa"],
+  "common_name":"swiftwater hydra","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_038396675.1/"},
+
+  {"id":"GCA_048301705.1","display_name":"Nanomia septata","taxid":3117660,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Cnidaria","Hydrozoa"],
+  "common_name":"Common siphonophore","assembly_url":"https://github.com/dunnlab/nanomia_genome/tree/main/analyses_annotation"},
 
   {"id":"GCA_048537945.1","display_name":"Mnemiopsis leidyi","taxid":27923,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Ctenophora"],
@@ -406,6 +818,14 @@
   {"id":"GCF_000090795.2","display_name":"Amphimedon queenslandica","taxid":400682,
   "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Porifera"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090795.2/"},
+
+  {"id":"GCF_963422355.1","display_name":"Corticium candelabrum","taxid":121492,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Porifera"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963422355.1/"},
+
+  {"id":"GCF_964019385.1","display_name":"Sycon ciliatum","taxid":27933,
+  "lineage":["Eukaryota","Opisthokonta","Holozoa","Metazoa","Porifera"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964019385.1/"},
 
   {"id":"GCF_002999335.1","display_name":"Cyclospora cayetanensis","taxid":88456,
   "lineage":["Eukaryota","SAR","Alveolata","Apicomplexa"],
@@ -427,6 +847,22 @@
   "lineage":["Eukaryota","SAR","Alveolata","Ciliophora"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000189635.1/"},
 
+  {"id":"GCA_001179505.1","display_name":"Vitrella brassicaformis","taxid":1169539,
+  "lineage":["Eukaryota","SAR","Alveolata","Colpodellida"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_001179505.1/"},
+
+  {"id":"GCA_947184155.2","display_name":"Cladocopium goreaui","taxid":2562237,
+  "lineage":["Eukaryota","SAR","Alveolata","Dinoflagellata"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947184155.2/"},
+
+  {"id":"GCA_905237085.1","display_name":"Polarella glacialis","taxid":89957,
+  "lineage":["Eukaryota","SAR","Alveolata","Dinoflagellata"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905237085.1/"},
+
+  {"id":"GCF_000006405.1","display_name":"Perkinsus marinus ATCC 50983","taxid":423536,
+  "lineage":["Eukaryota","SAR","Alveolata","Perkinsozoa"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006405.1/"},
+
   {"id":"GCA_054601695.1","display_name":"Amorphochlora amoebiformis","taxid":1561963,
   "lineage":["Eukaryota","SAR","Rhizaria","Cercozoa"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054601695.1/"},
@@ -434,6 +870,10 @@
   {"id":"GCA_036867785.1","display_name":"Plasmodiophora brassicae","taxid":37360,
   "lineage":["Eukaryota","SAR","Rhizaria","Endomyxa"],
   "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036867785.1/"},
+
+  {"id":"GCA_000512085.1","display_name":"Reticulomyxa filosa","taxid":46433,
+  "lineage":["Eukaryota","SAR","Rhizaria","Retaria"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000512085.1/"},
 
   {"id":"GCF_000149405.2","display_name":"Thalassiosira pseudonana CCMP1335","taxid":296543,
   "lineage":["Eukaryota","SAR","Stramenopiles","Bacillariophyta"],
@@ -453,6 +893,9 @@
 
   {"id":"GCF_000151545.1","display_name":"Saprolegnia parasitica CBS 223.65","taxid":695850,
   "lineage":["Eukaryota","SAR","Stramenopiles","Oomycetes"],
-  "common_name":"saprolegniosis parasite","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151545.1/"}
-]
+  "common_name":"saprolegniosis parasite","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151545.1/"},
 
+  {"id":"GCA_964200065.2","display_name":"Ectocarpus siliculosus","taxid":2880,
+  "lineage":["Eukaryota","SAR","Stramenopiles","Phaeophyceae"],
+  "common_name":"","assembly_url":"https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964200065.2/"}
+]
